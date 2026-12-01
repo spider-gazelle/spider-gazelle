@@ -26,7 +26,7 @@ shards:
 
   json-schema:
     git: https://github.com/spider-gazelle/json-schema.git
-    version: 2.1.1
+    version: 2.1.4
 
   lucky_router:
     git: https://github.com/luckyframework/lucky_router.git
