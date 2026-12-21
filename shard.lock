@@ -6,7 +6,7 @@ shards:
 
   ameba:
     git: https://github.com/veelenga/ameba.git
-    version: 1.7.0
+    version: 1.7.1
 
   backtracer:
     git: https://github.com/sija/backtracer.cr.git
@@ -30,5 +30,5 @@ shards:
 
   lucky_router:
     git: https://github.com/stakach/lucky_router.git
-    version: 0.6.3+git.commit.b9112fc1fa42a5d34a817c14cd7766d5874c16e5
+    version: 0.6.3+git.commit.47febf05a3c90ac17aff13d6b67b239f013f3f75
 
