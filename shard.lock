@@ -2,7 +2,7 @@ version: 2.0
 shards:
   action-controller:
     git: https://github.com/spider-gazelle/action-controller.git
-    version: 9.6.2
+    version: 9.6.3
 
   ameba:
     git: https://github.com/veelenga/ameba.git
@@ -29,6 +29,6 @@ shards:
     version: 2.1.4
 
   lucky_router:
-    git: https://github.com/stakach/lucky_router.git
-    version: 0.6.3+git.commit.47febf05a3c90ac17aff13d6b67b239f013f3f75
+    git: https://github.com/luckyframework/lucky_router.git
+    version: 0.6.3+git.commit.bdb077846836cb7e5b60608f8917e02794e06f0a
 
